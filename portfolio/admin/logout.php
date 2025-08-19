@@ -1,0 +1,27 @@
+<?php
+session_start();
+
+// Log the logout
+if (isset($_SESSION['admin_username'])) {
+    error_log("Admin logout: " . $_SESSION['admin_username'] . " from IP: " . ($_SERVER['REMOTE_ADDR'] ?? 'unknown'));
+}
+
+// Destroy all session data
+$_SESSION = array();
+
+// If a session cookie is used, destroy it
+if (ini_get("session.use_cookies")) {
+    $params = session_get_cookie_params();
+    setcookie(session_name(), '', time() - 42000,
+        $params["path"], $params["domain"],
+        $params["secure"], $params["httponly"]
+    );
+}
+
+// Destroy the session
+session_destroy();
+
+// Redirect to login page
+header('Location: login.php');
+exit;
+?>

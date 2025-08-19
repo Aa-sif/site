@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Navigation Test - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .test-info {
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+            text-align: center;
+        }
+        
+        .test-info h2 {
+            color: #6366f1;
+            margin-bottom: 1rem;
+        }
+        
+        .test-steps {
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .test-steps li {
+            margin-bottom: 0.5rem;
+            padding: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+        }
+        
+        .mobile-only {
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-only {
+                display: block;
+                background: rgba(16, 185, 129, 0.2);
+                border: 1px solid rgba(16, 185, 129, 0.3);
+                border-radius: 8px;
+                padding: 1rem;
+                margin: 1rem 0;
+                text-align: center;
+                color: #10b981;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">ASIF</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="works.html">Works</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Test Content -->
+    <section style="padding-top: 120px; min-height: 100vh;">
+        <div class="container">
+            <div class="test-info">
+                <h2>🧪 Mobile Navigation Test</h2>
+                <p>This page helps you test the mobile navigation functionality on your portfolio.</p>
+            </div>
+
+            <div class="mobile-only">
+                <strong>📱 Mobile View Detected!</strong><br>
+                You should see the hamburger menu (☰) in the top right corner.
+            </div>
+
+            <div class="test-steps">
+                <h3>Testing Steps:</h3>
+                <ol>
+                    <li><strong>Resize your browser</strong> to mobile width (or use browser dev tools)</li>
+                    <li><strong>Look for the hamburger menu</strong> (☰) in the top right</li>
+                    <li><strong>Click the hamburger menu</strong> to open mobile navigation</li>
+                    <li><strong>Test navigation links</strong> - they should work smoothly</li>
+                    <li><strong>Click outside or resize</strong> to close the menu</li>
+                </ol>
+            </div>
+
+            <div class="test-info">
+                <h3>Expected Behavior:</h3>
+                <ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+                    <li>✅ Hamburger menu appears on mobile</li>
+                    <li>✅ Smooth slide-in animation from left</li>
+                    <li>✅ Full-screen overlay with backdrop blur</li>
+                    <li>✅ Touch-friendly button sizes</li>
+                    <li>✅ Smooth transitions and animations</li>
+                    <li>✅ Menu closes when clicking links or outside</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin: 2rem 0;">
+                <a href="index.html" class="cta-button primary">
+                    <i class="fas fa-home"></i>
+                    Back to Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
